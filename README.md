@@ -20,14 +20,15 @@ AI-assisted compliance screening for Cambodian healthcare social media posts.
    ```
 6. Open the frontend at http://localhost:5173.
 
-The default setup uses the Singapore region for Southeast Asia:
+The default production model setup is:
 
 ```env
-AWS_REGION=ap-southeast-1
-BEDROCK_MODEL_ID=apac.anthropic.claude-3-5-sonnet-20241022-v2:0
+AWS_REGION=us-east-1
+BEDROCK_MODEL_ID=global.anthropic.claude-sonnet-4-5-20250929-v1:0
+BEDROCK_MAX_TOKENS=8000
 ```
 
-Use a model ID that is enabled for your Bedrock account. For Southeast Asia, the `apac.` inference profile is the right first choice for Claude 3.5 Sonnet v2.
+Use a model ID that is enabled for your Bedrock account. For public deployment notes, see `DEPLOYMENT.md`.
 
 ## Notes
 

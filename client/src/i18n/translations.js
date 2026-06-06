@@ -6,6 +6,23 @@ export const translations = {
     headerBadge: "Cambodia healthcare advertising review",
     languageKhmer: "ខ្មែរ",
     languageEnglish: "English",
+    viewPrakasDocument: "View Prakas",
+    prakasDocumentTitle: "Prakas 2048 Reference Document",
+    prakasDocumentDescription: "Official healthcare advertising compliance reference",
+    openPrakasInNewTab: "Open official document",
+    closePrakasDocument: "Close document",
+    loadingPrakasDocument: "Loading Prakas document...",
+    prakasDocumentError: "The document could not be rendered in the app.",
+    prakasDocumentFallback: "Use the button below to open the PDF directly.",
+    prakasDocumentPage: "Prakas document page",
+    donate: "Support",
+    donationTitle: "Support MediKrom",
+    donationDescription:
+      "If you support this work, your contribution helps cover AI usage costs and continued development.",
+    donationQrAlt: "Donation QR code",
+    openDonationQr: "Open QR image",
+    downloadDonationQr: "Download QR image",
+    closeDonation: "Close support dialog",
     uploadImageLabel: "Healthcare post screenshot/photo",
     uploadImageTitle: "Upload JPEG, PNG, or WEBP",
     uploadImageHint: "Maximum file size: 8MB",
@@ -70,6 +87,22 @@ export const translations = {
     footerCredit: "Built by Eung Meng Chhorng",
     footerDisclaimer:
       "AI-assisted compliance risk screening only. Not legal advice, medical advice, or final Ministry of Health approval.",
+    triggerLabels: {
+      identifiable_patient_in_promotional_content: "Identifiable patient in promotional content",
+      booking_now_call_to_action: "Booking now call to action",
+      missing_moh_permit_number: "Missing Ministry of Health permit number",
+      patient_used_for_commercial_purpose: "Patient used for commercial purpose",
+      missing_patient_consent_statement: "Missing patient consent statement",
+      missing_mandatory_information: "Missing mandatory information"
+    },
+    sourceLabels: {
+      image: "Image",
+      caption: "Caption",
+      both: "Image + caption",
+      visual: "Visual",
+      user_context: "User context",
+      backend_scan: "Keyword scan"
+    },
     riskLabels: {
       patientPrivacy: "Patient privacy",
       patientDignity: "Patient dignity",
@@ -97,6 +130,23 @@ export const translations = {
     headerBadge: "ការត្រួតពិនិត្យផ្សព្វផ្សាយសុខាភិបាលកម្ពុជា",
     languageKhmer: "ខ្មែរ",
     languageEnglish: "English",
+    viewPrakasDocument: "មើលប្រកាស",
+    prakasDocumentTitle: "ឯកសារយោងប្រកាសលេខ ២០៤៨",
+    prakasDocumentDescription: "ឯកសារយោងផ្លូវការសម្រាប់អនុលោមភាពផ្សព្វផ្សាយសុខាភិបាល",
+    openPrakasInNewTab: "បើកឯកសារផ្លូវការ",
+    closePrakasDocument: "បិទឯកសារ",
+    loadingPrakasDocument: "កំពុងផ្ទុកឯកសារប្រកាស...",
+    prakasDocumentError: "មិនអាចបង្ហាញឯកសារនៅក្នុងកម្មវិធីបានទេ។",
+    prakasDocumentFallback: "សូមប្រើប៊ូតុងខាងក្រោមដើម្បីបើក PDF ដោយផ្ទាល់។",
+    prakasDocumentPage: "ទំព័រឯកសារប្រកាស",
+    donate: "គាំទ្រ",
+    donationTitle: "គាំទ្រ MediKrom មេឌីក្រម",
+    donationDescription:
+      "ប្រសិនបើអ្នកគាំទ្រការងារនេះ ការរួមចំណែករបស់អ្នកនឹងជួយចំណាយលើការប្រើប្រាស់ AI និងការអភិវឌ្ឍបន្ត។",
+    donationQrAlt: "QR code សម្រាប់គាំទ្រ",
+    openDonationQr: "បើករូបភាព QR",
+    downloadDonationQr: "ទាញយករូបភាព QR",
+    closeDonation: "បិទផ្ទាំងគាំទ្រ",
     uploadImageLabel: "រូបភាព ឬ screenshot នៃមាតិកាទាក់ទងសុខាភិបាល",
     uploadImageTitle: "បញ្ចូល JPEG, PNG ឬ WEBP",
     uploadImageHint: "ទំហំអតិបរមា: 8MB",
@@ -161,6 +211,22 @@ export const translations = {
     footerCredit: "បង្កើតដោយ អ៊ឹង ម៉េងឈ័ង",
     footerDisclaimer:
       "ផ្ដល់ការពិនិត្យហានិភ័យអនុលោមភាពដោយជំនួយ AI ប៉ុណ្ណោះ។ មិនមែនជាដំបូន្មានច្បាប់ ដំបូន្មានវេជ្ជសាស្ត្រ ឬការអនុម័តចុងក្រោយពីក្រសួងសុខាភិបាលឡើយ។",
+    triggerLabels: {
+      identifiable_patient_in_promotional_content: "អ្នកជំងឺអាចស្គាល់បានក្នុងមាតិកាផ្សព្វផ្សាយ",
+      booking_now_call_to_action: "ពាក្យជំរុញឱ្យកក់ឥឡូវនេះ",
+      missing_moh_permit_number: "ខ្វះលេខអនុញ្ញាតក្រសួងសុខាភិបាល",
+      patient_used_for_commercial_purpose: "ប្រើអ្នកជំងឺសម្រាប់គោលបំណងពាណិជ្ជកម្ម",
+      missing_patient_consent_statement: "ខ្វះសេចក្ដីបញ្ជាក់ការយល់ព្រមពីអ្នកជំងឺ",
+      missing_mandatory_information: "ខ្វះព័ត៌មានចាំបាច់"
+    },
+    sourceLabels: {
+      image: "រូបភាព",
+      caption: "Caption",
+      both: "រូបភាព + Caption",
+      visual: "រូបភាព",
+      user_context: "បរិបទអ្នកប្រើប្រាស់",
+      backend_scan: "ការស្កេនពាក្យគន្លឹះ"
+    },
     riskLabels: {
       patientPrivacy: "ការសម្ងាត់អ្នកជំងឺ",
       patientDignity: "កិត្តិយសអ្នកជំងឺ",

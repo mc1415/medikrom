@@ -23,7 +23,7 @@ export default function AnalyzedPostSummary({
 
       <div className="mt-4 grid gap-4 sm:grid-cols-[112px_1fr]">
         {imagePreview ? (
-          <img src={imagePreview} alt={labels.imagePreviewAlt} className="h-28 w-full rounded-xl object-cover sm:w-28" />
+          <img src={imagePreview} alt={labels.imagePreviewAlt} className="h-auto w-full rounded-xl object-contain sm:w-28" />
         ) : (
           <div className="flex h-28 items-center justify-center rounded-xl bg-slate-100 text-sm text-slate-500">{labels.imageRequired}</div>
         )}

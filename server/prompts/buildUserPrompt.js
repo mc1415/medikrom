@@ -33,6 +33,7 @@ The first character of your response must be { and the last character must be }.
 
 Keep the report concise so the JSON always completes:
 - detectedRegulatoryTriggers: maximum 6 strongest triggers
+- detectedRegulatoryTriggers.trigger: use a short human-readable label, not a snake_case identifier
 - specificViolations: maximum 6 items
 - missingRequiredElements: maximum 8 items
 - remediation: maximum 7 items
@@ -68,6 +69,7 @@ ${JSON.stringify(keywordScanResults, null, 2)}
 
 សូមសរសេររបាយការណ៍ឱ្យខ្លី និងបញ្ចប់ JSON ឱ្យពេញលេញ:
 - detectedRegulatoryTriggers: យកត្រឹម ៦ ចំណុចសំខាន់បំផុត
+- detectedRegulatoryTriggers.trigger: ប្រើឈ្មោះខ្លីដែលអ្នកប្រើអាចអានបាន កុំប្រើ snake_case identifier
 - specificViolations: យកត្រឹម ៦ ចំណុច
 - missingRequiredElements: យកត្រឹម ៨ ចំណុច
 - remediation: យកត្រឹម ៧ ចំណុច

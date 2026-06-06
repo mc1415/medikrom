@@ -3,11 +3,11 @@ import icon from "../assets/medikrom-icon.png";
 
 export default function LoadingPanel({ labels }) {
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/25 px-4 py-6 backdrop-blur-md">
+    <div data-loading-overlay="true" className="fixed inset-0 z-[70] flex items-center justify-center bg-slate-950/45 px-4 py-6 backdrop-blur-xl">
       <section
         aria-live="polite"
         role="status"
-        className="w-full max-w-lg rounded-3xl border border-white/70 bg-white/95 p-5 shadow-2xl shadow-teal-950/20 backdrop-blur transition-all duration-300 sm:p-6"
+        className="w-full max-w-lg rounded-3xl border border-white/80 bg-white/95 p-5 shadow-2xl shadow-teal-950/25 ring-1 ring-slate-950/5 backdrop-blur transition-all duration-300 sm:p-6"
       >
         <div className="flex items-center gap-4">
           <div className="relative flex h-16 w-16 shrink-0 items-center justify-center">

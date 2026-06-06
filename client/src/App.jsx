@@ -7,6 +7,8 @@ import AnalyzedPostSummary from "./components/AnalyzedPostSummary.jsx";
 import LoadingPanel from "./components/LoadingPanel.jsx";
 import ReportPdfTemplate from "./components/ReportPdfTemplate.jsx";
 import Footer from "./components/Footer.jsx";
+import PrakasPdfModal from "./components/PrakasPdfModal.jsx";
+import DonationModal from "./components/DonationModal.jsx";
 import { analyzePost } from "./api/analyzePost.js";
 import { translations } from "./i18n/translations.js";
 import { createReportFileName, downloadReportPdf } from "./utils/downloadReportPdf.js";
@@ -32,11 +34,17 @@ export default function App() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [language, setLanguage] = useState("km");
+  const [showPrakasDocument, setShowPrakasDocument] = useState(false);
+  const [showDonation, setShowDonation] = useState(false);
   const [isEditingInput, setIsEditingInput] = useState(true);
   const [downloadingPdf, setDownloadingPdf] = useState(false);
   const reportTopRef = useRef(null);
   const reportPdfRef = useRef(null);
   const labels = translations[language] || translations.km;
+
+  useEffect(() => {
+    document.documentElement.lang = language === "en" ? "en" : "km";
+  }, [language]);
 
   useEffect(() => {
     if (!image) {
@@ -117,7 +125,13 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-teal-50 via-white to-sky-50 text-medikrom-ink">
-      <Header language={language} setLanguage={setLanguage} labels={labels} />
+      <Header
+        language={language}
+        setLanguage={setLanguage}
+        labels={labels}
+        onOpenDocument={() => setShowPrakasDocument(true)}
+        onOpenDonation={() => setShowDonation(true)}
+      />
       <main className="mx-auto grid max-w-7xl gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[minmax(0,0.86fr)_minmax(420px,1.14fr)] lg:px-8">
         <div className="space-y-5 transition-all duration-300">
           {!report || isEditingInput ? (
@@ -148,7 +162,6 @@ export default function App() {
               downloadingPdf={downloadingPdf}
             />
           )}
-          {loading ? <LoadingPanel labels={labels} /> : null}
           {error ? (
             <div className="rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium leading-7 text-red-800">
               {error}
@@ -178,6 +191,13 @@ export default function App() {
         </div>
       </main>
       <Footer labels={labels} />
+      {loading ? <LoadingPanel labels={labels} /> : null}
+      {showPrakasDocument ? (
+        <PrakasPdfModal labels={labels} onClose={() => setShowPrakasDocument(false)} />
+      ) : null}
+      {showDonation ? (
+        <DonationModal labels={labels} onClose={() => setShowDonation(false)} />
+      ) : null}
       {report ? (
         <div className="pointer-events-none fixed -left-[9999px] top-0">
           <div ref={reportPdfRef}>

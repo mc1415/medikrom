@@ -17,6 +17,10 @@ body {
   margin: 0;
 }
 
+body:has([data-loading-overlay="true"]) {
+  overflow: hidden;
+}
+
 button,
 input,
 textarea {

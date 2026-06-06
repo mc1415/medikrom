@@ -1,3 +1,5 @@
+import { formatSourceLabel, formatTriggerLabel } from "../utils/formatTriggerLabel.js";
+
 const SEVERITY_STYLES = {
   LOW: "bg-slate-100 text-slate-700",
   MEDIUM: "bg-yellow-100 text-yellow-900",
@@ -14,12 +16,12 @@ export default function RegulatoryTriggers({ triggers = [], labels }) {
           {triggers.map((trigger, index) => (
             <article key={`${trigger.trigger}-${index}`} className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
               <div className="flex flex-wrap items-center gap-2">
-                <h4 className="font-semibold text-slate-900">{trigger.trigger}</h4>
+                <h4 className="font-semibold text-slate-900">{formatTriggerLabel(trigger.trigger, labels)}</h4>
                 <span className={`rounded-md px-2.5 py-1 text-xs font-semibold ${SEVERITY_STYLES[trigger.severity] || "bg-slate-200 text-slate-700"}`}>
                   {trigger.severity || labels.unknown}
                 </span>
                 <span className="rounded-md bg-white px-2.5 py-1 text-xs font-medium text-slate-600 ring-1 ring-slate-200">
-                  {trigger.source || labels.unknown}
+                  {formatSourceLabel(trigger.source, labels)}
                 </span>
               </div>
               {trigger.matchedText ? <p className="mt-2 text-sm font-medium text-slate-800">{labels.matched}: {trigger.matchedText}</p> : null}
